@@ -1,0 +1,5 @@
+crewai
+streamlit
+openai
+python-dotenv
+pypdf
