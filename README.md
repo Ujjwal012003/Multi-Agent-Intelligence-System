@@ -64,9 +64,10 @@ The system features four distinct modes, each powered by a specialized agent or 
 
 ### Installation
 
-1.  **Clone the repository** (if applicable) or navigate to the project folder:
+1.  **Clone the repository**:
     ```bash
-    cd Central_Intelligence
+    git clone https://github.com/Ujjwal012003/Multi-Agent-Intelligence-System.git
+    cd Multi-Agent-Intelligence-System
     ```
 
 2.  **Create a Virtual Environment** (recommended):
