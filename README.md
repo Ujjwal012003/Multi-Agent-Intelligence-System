@@ -1,6 +1,6 @@
-# 🧠 Central Intelligence System
+# Central Intelligence System
 
-## 📖 Overview
+## Overview
 
 The **Central Intelligence System** is a powerful Multi-Agent Operating System built with **Streamlit**, **CrewAI**, and **OpenAI**. It serves as a unified interface to interact with various specialized AI agents, each designed to perform complex tasks ranging from financial analysis to simulating a digital persona.
 
@@ -52,7 +52,7 @@ The system features four distinct modes, each powered by a specialized agent or 
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -105,7 +105,7 @@ The system features four distinct modes, each powered by a specialized agent or 
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 Central_Intelligence/
